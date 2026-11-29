@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- SwipeClean mark (draft 2026-11-05): a coral card swiped away to the left, a green "keep" card on top. -->
+  <rect width="1024" height="1024" fill="#16171D"/>
+  <g transform="translate(-36 0)">
+  <g transform="rotate(-16 512 560)">
+    <rect x="262" y="250" width="420" height="560" rx="64" fill="#F0503F"/>
+  </g>
+  <rect x="372" y="232" width="420" height="560" rx="64" fill="#F5F2EC"/>
+  <rect x="412" y="272" width="340" height="300" rx="36" fill="#FFC93C"/>
+  <path d="M498 690 l56 56 l112 -124" fill="none" stroke="#1FA968" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
